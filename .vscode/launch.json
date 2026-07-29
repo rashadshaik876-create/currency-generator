@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.currencyconverter.Main",
+            "projectName": "CurrencyConverterApp_9c999fb2"
+        },
+        {
+            "type": "java",
+            "name": "Launch Currency Converter",
+            "request": "launch",
+            "mainClass": "com.currencyconverter.Main",
+            "projectName": "CurrencyConverterApp"
+        }
+    ]
+}
